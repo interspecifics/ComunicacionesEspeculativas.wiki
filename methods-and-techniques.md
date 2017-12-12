@@ -4,6 +4,7 @@
 
 ## Modelling
 * http://haselofflab.github.io/CellModeller/
+* https://github.com/PySCeS
 
 ## Processing
 * https://egtheory.wordpress.com/2016/04/21/automicroscopy/
