@@ -21,3 +21,4 @@
 * https://github.com/PacktPublishing/Artificial-Intelligence-with-Python
 * https://github.com/fchollet/deep-learning-with-python-notebooks
 * https://iamtrask.github.io/2015/07/12/basic-python-network/
+* http://pybrain.org/
