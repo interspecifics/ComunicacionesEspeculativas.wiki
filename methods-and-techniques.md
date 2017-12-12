@@ -10,9 +10,10 @@
 * http://pythonvision.org/basic-tutorial/
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4172099/
 
-## Count
+## Count | mobility 
 * http://www.sixthresearcher.com/counting-blue-and-white-bacteria-colonies-with-python-and-opencv/
 * https://boopis.com/blog/2016/07/06/using-node-js-and-open-cv-to-count-colonies-on-a-petri-dish/
+* https://pypi.python.org/pypi/heteromotility/0.1.3
 
 ## Microscopy
 * https://github.com/uncommoncode/uscpy
