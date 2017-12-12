@@ -16,3 +16,7 @@
 
 ## Microscopy
 * https://github.com/uncommoncode/uscpy
+
+## AI
+https://github.com/PacktPublishing/Artificial-Intelligence-with-Python
+https://github.com/fchollet/deep-learning-with-python-notebooks
